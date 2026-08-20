@@ -1,0 +1,14 @@
+--------------------------------------------------
+Date : 28-07-2026 10:02:09
+Message : This is a test exception.
+Source : ZoneManagement.API
+StackTrace :    at ZoneManagement.API.Controllers.ZoneController.GetZone(Int32 zoneId)
+--------------------------------------------------
+
+--------------------------------------------------
+Date : 28-07-2026 10:02:50
+Message : This is a test exception.
+Source : ZoneManagement.API
+StackTrace :    at ZoneManagement.API.Controllers.ZoneController.GetZone(Int32 zoneId)
+--------------------------------------------------
+
